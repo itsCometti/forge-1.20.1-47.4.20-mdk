@@ -17,9 +17,7 @@ import org.slf4j.Logger;
 @Mod(LearningMod.MOD_ID)
 public class LearningMod
 {
-    // Define mod id in a common place for everything to reference
     public static final String MOD_ID = "learningmod";
-    // Directly reference a slf4j logger
     private static final Logger LOGGER = LogUtils.getLogger();
 
     public LearningMod(FMLJavaModLoadingContext context)
