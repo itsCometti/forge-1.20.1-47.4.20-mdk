@@ -17,6 +17,7 @@ import org.slf4j.Logger;
 @Mod(LearningMod.MOD_ID)
 public class LearningMod
 {
+    // a
     public static final String MOD_ID = "learningmod";
     private static final Logger LOGGER = LogUtils.getLogger();
 
