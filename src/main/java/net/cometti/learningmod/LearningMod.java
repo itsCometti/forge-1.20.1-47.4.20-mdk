@@ -1,6 +1,13 @@
 package net.cometti.learningmod;
 
 import com.mojang.logging.LogUtils;
+import net.cometti.learningmod.block.ModBlocks;
+import net.cometti.learningmod.item.ModCreativeModTabs;
+import net.cometti.learningmod.item.ModItems;
+import net.minecraft.client.renderer.ItemBlockRenderTypes;
+import net.minecraft.client.renderer.RenderType;
+import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraftforge.api.distmarker.Dist;
 import net.minecraftforge.common.MinecraftForge;
 import net.minecraftforge.event.BuildCreativeModeTabContentsEvent;
@@ -24,6 +31,11 @@ public class LearningMod
     {
         IEventBus modEventBus = context.getModEventBus();
 
+        ModCreativeModTabs.register(modEventBus);
+
+        ModItems.register(modEventBus);
+        ModBlocks.register(modEventBus);
+
         modEventBus.addListener(this::commonSetup);
 
         MinecraftForge.EVENT_BUS.register(this);
@@ -38,7 +50,10 @@ public class LearningMod
     // Add the example block item to the building blocks tab
     private void addCreative(BuildCreativeModeTabContentsEvent event)
     {
-
+        if(event.getTabKey() == CreativeModeTabs.INGREDIENTS) {
+            event.accept(ModItems.ANT);
+            event.accept(ModItems.VIC);
+        }
     }
 
     // You can use SubscribeEvent and let the Event Bus discover methods to call
@@ -54,7 +69,7 @@ public class LearningMod
         @SubscribeEvent
         public static void onClientSetup(FMLClientSetupEvent event)
         {
-
+            ItemBlockRenderTypes.setRenderLayer(ModBlocks.ANT_BLOCK.get(), RenderType.translucent());
         }
     }
 }
