@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "XXX",
+    "XYX",
+    "XXX"
+  ],
+
+  "key": {
+    "X": {
+      "item": "learningmod:ant"
+    },
+    "Y": {
+      "item": "learningmod:vic"
+    }
+  },
+
+  "result": {
+    "item": "learningmod:ant_vector_block"
+  }
+}

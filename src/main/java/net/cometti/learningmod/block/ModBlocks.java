@@ -21,6 +21,9 @@ public class ModBlocks {
     public static final RegistryObject<Block> ANT_BLOCK = registerBlock("ant_block",
             () -> new Block(BlockBehaviour.Properties.copy(Blocks.IRON_BLOCK).noOcclusion().strength(0.5f)));
 
+    public static final RegistryObject<Block> ANT_VECTOR_BLOCK = registerBlock("ant_vector_block",
+            () -> new Block(BlockBehaviour.Properties.copy(Blocks.IRON_BLOCK).strength(0.9f)));
+
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {
         RegistryObject<T> toReturn = BLOCKS.register(name, block);
         registerBlockItem(name, toReturn);

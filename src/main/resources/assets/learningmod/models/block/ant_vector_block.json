@@ -1,0 +1,6 @@
+{
+  "parent": "cube_all",
+  "textures": {
+    "all": "learningmod:block/ant_vector_block"
+  }
+}
