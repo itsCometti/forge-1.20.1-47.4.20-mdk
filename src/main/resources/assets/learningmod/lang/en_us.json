@@ -2,7 +2,9 @@
   "item.learningmod.ant": "Ant",
   "item.learningmod.vic": "Vector",
 
-  "block.learningmod.ant_block": "Bloco de Ant",
+  "block.learningmod.ant_block": "Ant Block",
 
-  "creativetab.beta_tab": "Betinhas.exe"
+  "block.learningmod.ant_vector_block": "Ant Vector Block",
+
+  "creativetab.beta_tab": "Betas.exe"
 }

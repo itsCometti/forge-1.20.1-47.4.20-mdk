@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "learningmod:block/ant_vector_block.json"
+      "model": "learningmod:block/ant_vector_block"
     }
   }
 }

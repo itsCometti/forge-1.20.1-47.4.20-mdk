@@ -1,5 +1,5 @@
 {
-  "parent": "cube_all",
+  "parent": "minecraft:block/cube_all",
   "textures": {
     "all": "learningmod:block/ant_vector_block"
   }
